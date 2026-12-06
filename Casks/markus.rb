@@ -2,8 +2,8 @@
 # https://github.com/benquemax/markus-the-editor
 
 cask "markus" do
-  version "0.11.1"
-  sha256 "8e363464c1924f1113335a8ada1588546d6c41f7d6daa7c60768c9d7ab5ec695"
+  version "0.12.0"
+  sha256 "1eb30b48cc1bdf4db9c2e70ecf4c05dbe04c95a43e4bb276767ca8a12e71c011"
 
   url "https://github.com/benquemax/markus-the-editor/releases/download/v#{version}/Markus-#{version}.dmg"
   name "Markus"
